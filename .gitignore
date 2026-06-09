@@ -1,0 +1,24 @@
+# Visual Studio build artifacts
+Debug/
+Release/
+x64/
+*.tlog
+*.obj
+*.obj.enc
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.recipe
+*.log
+
+# User-specific VS files (but keep project files)
+*.vcxproj.user
+*.suo
+
+# IDE
+.vs/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="tiwate/tiwate.vcxproj" Id="058a1102-2e58-48cc-8656-24897881fb5f" />
+</Solution>
